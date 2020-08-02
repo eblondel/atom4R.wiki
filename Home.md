@@ -36,6 +36,12 @@ Many thanks to the following organizations that have provided fundings for stren
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[4.2.2 Dublin Core Entry objects](#atom4R-create-dublincore)<br/>
 &nbsp;&nbsp;&nbsp;[4.3 Publish Atom XML records](#atom4R-publish)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[4.3.1 SWORD API for Dataverse](#atom4R-publish-sword-dataverse)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[4.3.1.1 Create Dataverse record](#atom4R-publish-sword-dataverse-create)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[4.3.1.2 Read Dataverse record](#atom4R-publish-sword-dataverse-read)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[4.3.1.3 Update Dataverse record](#atom4R-publish-sword-dataverse-update)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[4.3.1.4 Delete Dataverse record](#atom4R-publish-sword-dataverse-delete)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[4.3.1.5 Add/Remove files in a Dataverse record](#atom4R-publish-sword-dataverse-files)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[4.3.1.6 Publish Dataverse record](#atom4R-publish-sword-dataverse-publish)<br/>
 [**5. Issue reporting**](#package_issues)<br/>
 
 <a name="package_overview"/>
@@ -323,8 +329,8 @@ To delete specific files, use the ``files`` argument, silimarly to ``addFilesToD
 To publish an existing record, Dataverse SWORD API requires to specify the global Identifier for the previously deposited record. This is represented by a string giving the DOI reserved by Dataverse when the record was created:
 
 ```r
-#Delete with SWORD
-out <- API$publishDataverseRecord("doi:10.XXX/10XXXX")
+#Publish with SWORD
+out <- SWORD$publishDataverseRecord("doi:10.XXX/10XXXX")
 ```
 
 A published record on Dataverse cannot be deleted by yourself. If you want to delete a Dataverse record you should contact your Dataverse administrator. However it is possible to edit a record. Its newer publication will induce the creation of a new record version in Dataverse.
