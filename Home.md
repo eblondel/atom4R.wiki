@@ -50,7 +50,7 @@ Many thanks to the following organizations that have provided fundings for stren
 
 ***
 
-The [atom4R](https://doi.org/10.5281/zenodo.3970170) package rovides tools to read/write/publish metadata based on the [Atom XML syndication format](https://www.ietf.org/rfc/rfc4287). This includes support of [Dublin Core XML implementation](https://www.dublincore.org/specifications/dublin-core/dc-xml-guidelines/), and a client to APIs implementing the AtomPub SWORD API specification.
+The [atom4R](https://doi.org/10.5281/zenodo.3970170) package provides tools to read/write/publish metadata based on the [Atom XML syndication format](https://www.ietf.org/rfc/rfc4287). This includes support of [Dublin Core XML implementation](https://www.dublincore.org/specifications/dublin-core/dc-xml-guidelines/), and a client to APIs implementing the AtomPub SWORD API specification.
 
 An introduction on the Atom web standard(s), including the Atom XML Syndication format and AtomPub protocol can be found at [https://en.wikipedia.org/wiki/Atom_(Web_standard).
 
