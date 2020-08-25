@@ -344,3 +344,8 @@ A published record on Dataverse cannot be deleted by yourself. If you want to de
 ***
 
 Issues can be reported at https://github.com/eblondel/atom4R/issues
+
+Related to Dataverse
+
+- Any way to search datasets / get dataset by "other ID" instead of DOI: https://github.com/IQSS/dataverse/issues/6952
+- Dataverse QA integration tests with Docker - need of default token: https://github.com/IQSS/dataverse-docker/issues/40 
